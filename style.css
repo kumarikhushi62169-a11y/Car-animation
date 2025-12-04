@@ -1,20 +1,23 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
-body{
+
+body {
     overflow: hidden;
-animation: shakebody linear 6s infinite;
-    
+    animation: shakebody linear 6s infinite;
+
 }
-.sky{
-    height:100vh ;
+
+.sky {
+    height: 100vh;
     background-image: url(background.jpg);
     background-repeat: no-repeat;
     width: 100%;
     position: absolute;
 }
-.trees{
+
+.trees {
     height: 100vh;
     width: 100%;
     background-image: url(trees.png);
@@ -22,6 +25,7 @@ animation: shakebody linear 6s infinite;
     position: absolute;
     top: -144px;
 }
+
 .track {
     height: 60vh;
     width: 800vw;
@@ -29,72 +33,77 @@ animation: shakebody linear 6s infinite;
     background-repeat: repeat-x;
     /* background-size: cover; */
     position: absolute;
-    top:70vh ;
-animation: carMove linear 6s infinite;
-    
-}
-.car{
-height: 100px;
-width: 380px;
-background-image: url(car_body.png);
-background-size: cover;
-background-repeat: no-repeat;
-position: absolute;
-left:444px ;
-bottom: 30vh;
-animation: shake linear .3s infinite;
+    top: 70vh;
+    animation: carMove linear 6s infinite;
 
 }
 
-  .wheel1 img{
-  width: 77px;
-  position: relative;
-  top: 42px;
-        left: 42px;
-animation: wheelRotation linear .16s infinite;
-    } 
-    .wheel2 img{
-  width: 77px;
-  position: relative;
-  top: -39px;
-        left:235px;
-animation: wheelRotation linear .16s infinite;
+.car {
+    height: 100px;
+    width: 380px;
+    background-image: url(car_body.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 444px;
+    bottom: 30vh;
+    animation: shake linear .3s infinite;
 
+}
+
+.wheel1 img {
+    width: 77px;
+    position: relative;
+    top: 42px;
+    left: 42px;
+    animation: wheelRotation linear .16s infinite;
+}
+
+.wheel2 img {
+    width: 77px;
+    position: relative;
+    top: -39px;
+    left: 235px;
+    animation: wheelRotation linear .16s infinite;
+
+}
+
+@keyframes wheelRotation {
+    100% {
+        transform: rotate(360deg);
     }
-    @keyframes wheelRotation
-    {
-        100%{
-            transform: rotate(360deg);
-        }
+}
+
+@keyframes carMove {
+    100% {
+        transform: translateX(-500vw);
     }
-     @keyframes carMove
-    {
-        100%{
-            transform: translateX(-500vw);
-        }
+}
+
+@keyframes shake {
+    0% {
+        transform: translateY(-5px);
     }
-       @keyframes shake
-    {
-        0%{
-            transform: translateY(-5px);
-        }
-         50%{
-            transform: translateY(5px);
-        }
-         100%{
-            transform: translateY(-5px);
-        }
+
+    50% {
+        transform: translateY(5px);
     }
-         @keyframes shakebody
-    {
-        0%{
-            transform: translateY(-50px);
-        }
-         50%{
-            transform: translateY(50px);
-        }
-         100%{
-            transform: translateY(-50px);
-        }
+
+    100% {
+        transform: translateY(-5px);
     }
-     
+}
+
+@keyframes shakebody {
+    0% {
+        transform: translateY(-50px);
+    }
+
+    50% {
+        transform: translateY(50px);
+    }
+
+    100% {
+        transform: translateY(-50px);
+    }
+}
